@@ -1,0 +1,10 @@
+{"id": "smoke_0000", "question": "A box has 3 red balls and 4 blue balls. How many balls are in the box in total?", "gold": "7"}
+{"id": "smoke_0001", "question": "Tom has 12 apples and gives 5 to his friend. How many apples does he have left?", "gold": "7"}
+{"id": "smoke_0002", "question": "A pack holds 4 pens. How many pens are in 5 packs?", "gold": "20"}
+{"id": "smoke_0003", "question": "Sara read 3 pages a day for 5 days. How many pages did she read in total?", "gold": "15"}
+{"id": "smoke_0004", "question": "A theatre has 6 rows with 7 seats each. How many seats are there?", "gold": "42"}
+{"id": "smoke_0005", "question": "There are 15 cookies shared equally among 5 children. How many cookies does each child get?", "gold": "3"}
+{"id": "smoke_0006", "question": "A shop sold 40 items on Monday and 60 on Tuesday. How many items did it sell in total?", "gold": "100"}
+{"id": "smoke_0007", "question": "Liam had 10 marbles and lost 4. How many marbles does he have now?", "gold": "6"}
+{"id": "smoke_0008", "question": "A bus can carry 25 people. How many people can 2 buses carry?", "gold": "50"}
+{"id": "smoke_0009", "question": "A garden has 8 rows of flowers with 9 flowers in each row. How many flowers are there?", "gold": "72"}
